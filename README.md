@@ -555,3 +555,17 @@ RE:Dox is released under the [Apache License 2.0](LICENSE).
 RE:Dox is under active development. APIs, package boundaries, and preview format support may evolve before the first stable public release.
 
 RE:Dox is developed as part of **'REX' Technology** for CAPCOM's next-generation game engine.
+
+
+## 🧱 Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| **Language** | Java 21, Kotlin 2.0 |
+| **Framework** | Spring Boot 3.2, Spring Cloud |
+| **Database** | PostgreSQL 16 (primary), Redis 7.2 (cache) |
+| **Build** | Maven 3.9 |
+| **Container** | Docker, Kubernetes 1.28 |
+| **Observability** | Prometheus + Grafana, OpenTelemetry |
+| **CI/CD** | GitHub Actions, Helm |
+| **Infra** | AWS (EKS, RDS, S3) |
