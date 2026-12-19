@@ -569,3 +569,22 @@ RE:Dox is developed as part of **'REX' Technology** for CAPCOM's next-generation
 | **Observability** | Prometheus + Grafana, OpenTelemetry |
 | **CI/CD** | GitHub Actions, Helm |
 | **Infra** | AWS (EKS, RDS, S3) |
+
+
+## High Availability
+
+### Deployment Topology
+- Minimum 3 app instances across 2 zones
+- Load balancer health-checks every 10s
+- Rolling deploys: max 1 instance down at a time
+
+### Database HA
+- Primary + 2 read replicas
+- Automatic failover (< 30s) via Patroni
+- Read queries routed to replicas
+
+### Recovery Time Objective
+- RTO: < 5 minutes (app)
+- RPO: < 1 second (WAL streaming)
+
+We perform quarterly DR exercises.
